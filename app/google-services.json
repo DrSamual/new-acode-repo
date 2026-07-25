@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "239346519980",
+    "firebase_url": "https://beatplay-8d24d-default-rtdb.firebaseio.com",
+    "project_id": "beatplay-8d24d",
+    "storage_bucket": "beatplay-8d24d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239346519980:android:2883ae0d2225f3a21c3409",
+        "android_client_info": {
+          "package_name": "com.beat.play"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb4nTwmaI0S2XnwbWO2-dBrZkCJXvDzok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

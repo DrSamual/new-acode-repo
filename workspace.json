@@ -1,0 +1,3306 @@
+{
+  "modules": [
+    {
+      "name": "BeatPlay",
+      "type": "JAVA_MODULE",
+      "contentRoots": [
+        {
+          "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay",
+          "excludedPatterns": [
+            "build/**",
+            ".gradle/**"
+          ],
+          "excludedUrls": [],
+          "sourceRoots": [
+            {
+              "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay",
+              "type": "kotlin-source"
+            }
+          ]
+        }
+      ],
+      "dependencies": [
+        {
+          "type": "moduleSource"
+        },
+        {
+          "type": "sdk",
+          "name": "17",
+          "kind": "jdk"
+        },
+        {
+          "type": "library",
+          "name": "android-36",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "jdk-stubs",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-annotations:16.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "javax.inject:javax.inject:1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:hilt-android-2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-unit-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:savedstate-1.2.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.room:room-common:2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:sqlite-framework-2.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-runtime-ktx-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:accompanist-systemuicontroller-0.34.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-util-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-ktx-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-runtime-compose-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-ui-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-storage-ktx-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-splashscreen-1.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-runtime-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-savedstate-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-compose-base-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-runtime-2.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-common-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-geometry-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:runtime-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:exifinterface-1.3.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okio:okio-jvm:3.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-icons-core-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-base-18.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:room-ktx-2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:viewpager-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:tracing-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-common-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-core-okio-jvm:1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:sqlite-2.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-appcheck-18.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-graphics-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-database-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-runtime-3.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-ripple-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-auth-interop-20.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-runtime-ktx-3.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.code.findbugs:jsr305:3.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:foundation-layout-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:hilt-navigation-compose-1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-database-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:dagger:2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-ktx-1.13.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:localbroadcastmanager-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:activity-1.9.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-compose-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-compose-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-basement-18.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.paging:paging-common-ktx:3.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-tooling-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-common-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-core-ktx-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-common-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-compose-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material3-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:activity-ktx-1.9.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:browser-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:credentials-1.2.0-rc01",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-exoplayer-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-exoplayer-hls-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-datasource-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:versionedparcelable-1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:customview-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:runtime-saveable-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:startup-runtime-1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-storage-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:animation-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.annotation:annotation-jvm:1.8.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-auth-23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:hilt-navigation-1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:animation-core-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:failureaccess:1.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-container-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-tasks-18.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-session-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-extractor-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:datastore-preferences-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib:2.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-common-ktx-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-database-ktx-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:dagger-lint-aar-2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains:annotations:23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:vectordrawable-1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-ktx:1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-auth-ktx-23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media-1.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-icons-extended-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:interpolator-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-appcheck-interop-17.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-base-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:recaptcha-18.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.arch.core:core-common:2.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:datastore-core-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:hilt-core:2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-components-18.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-test-manifest-1.6.8",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:annotation-experimental-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:profileinstaller-1.3.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-runtime-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:room-runtime-2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:customview-poolingcontainer-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:datastore-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-jvm:1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-decoder-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-database-collection-18.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-text-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-compose-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-runtime-ktx-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.concurrent:concurrent-futures:1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:emoji2-1.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:emoji2-1.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-java8:2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-1.13.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:savedstate-ktx-1.2.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:recyclerview-1.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-tooling-data-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-core-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:foundation-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-auth-api-phone-18.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okhttp3:okhttp:4.12.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-process-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:loader-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-ktx-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:autofill-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:guava:33.0.0-android",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:vectordrawable-animated-1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:integrity-1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:credentials-play-services-auth-1.2.0-rc01",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:accompanist-drawablepainter-0.32.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-common-ktx-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.code.gson:gson:2.11.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:activity-compose-1.9.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:fragment-1.5.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.errorprone:error_prone_annotations:2.27.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-tooling-preview-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:appcompat-resources-1.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "compile_and_runtime_not_namespaced_r_class_jar:debug:processDebugResources:R",
+          "scope": "compile"
+        }
+      ]
+    },
+    {
+      "name": "app",
+      "type": "JAVA_MODULE",
+      "contentRoots": [
+        {
+          "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app",
+          "excludedPatterns": [
+            "build/**",
+            ".gradle/**"
+          ],
+          "excludedUrls": [],
+          "sourceRoots": [
+            {
+              "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/src/main/java",
+              "type": "java-source"
+            }
+          ]
+        },
+        {
+          "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/src/main/java",
+          "excludedPatterns": [],
+          "excludedUrls": [],
+          "sourceRoots": [
+            {
+              "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/src/main/java",
+              "type": "java-source"
+            }
+          ]
+        },
+        {
+          "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/build/generated/ksp/debug",
+          "excludedPatterns": [],
+          "excludedUrls": [],
+          "sourceRoots": [
+            {
+              "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/build/generated/ksp/debug",
+              "type": "kotlin-source"
+            }
+          ]
+        },
+        {
+          "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/build/generated/source/buildConfig/debug",
+          "excludedPatterns": [],
+          "excludedUrls": [],
+          "sourceRoots": [
+            {
+              "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/build/generated/source/buildConfig/debug",
+              "type": "java-source"
+            }
+          ]
+        }
+      ],
+      "dependencies": [
+        {
+          "type": "moduleSource"
+        },
+        {
+          "type": "sdk",
+          "name": "17",
+          "kind": "jdk"
+        },
+        {
+          "type": "library",
+          "name": "android-36",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "jdk-stubs",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-annotations:16.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "javax.inject:javax.inject:1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:hilt-android-2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-unit-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:savedstate-1.2.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.room:room-common:2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:sqlite-framework-2.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-runtime-ktx-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:accompanist-systemuicontroller-0.34.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-util-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-ktx-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-runtime-compose-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-ui-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-storage-ktx-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-splashscreen-1.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-runtime-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-savedstate-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-compose-base-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-runtime-2.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-common-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-geometry-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:runtime-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:exifinterface-1.3.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okio:okio-jvm:3.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-icons-core-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-base-18.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:room-ktx-2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:viewpager-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:tracing-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-common-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-core-okio-jvm:1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:sqlite-2.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-appcheck-18.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-graphics-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-database-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-runtime-3.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-ripple-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-auth-interop-20.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-runtime-ktx-3.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.code.findbugs:jsr305:3.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:foundation-layout-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:hilt-navigation-compose-1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-database-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:dagger:2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-ktx-1.13.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:localbroadcastmanager-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:activity-1.9.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-compose-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-compose-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-basement-18.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.paging:paging-common-ktx:3.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-tooling-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-common-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-core-ktx-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:paging-common-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-compose-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material3-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:activity-ktx-1.9.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:browser-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:credentials-1.2.0-rc01",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-exoplayer-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-exoplayer-hls-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-datasource-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:versionedparcelable-1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:customview-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:runtime-saveable-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:startup-runtime-1.1.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-storage-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:animation-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.annotation:annotation-jvm:1.8.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-auth-23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:hilt-navigation-1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:animation-core-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:failureaccess:1.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-container-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-tasks-18.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-session-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-extractor-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:datastore-preferences-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib:2.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-common-ktx-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-database-ktx-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:dagger-lint-aar-2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains:annotations:23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:vectordrawable-1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-ktx:1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-auth-ktx-23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media-1.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-icons-extended-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:interpolator-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-appcheck-interop-17.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:coil-base-2.7.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:recaptcha-18.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.arch.core:core-common:2.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:datastore-core-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:hilt-core:2.51.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-components-18.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-test-manifest-1.6.8",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:annotation-experimental-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:profileinstaller-1.3.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-runtime-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:room-runtime-2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:customview-poolingcontainer-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:datastore-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-jvm:1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:media3-decoder-1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-database-collection-18.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-text-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-viewmodel-compose-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:navigation-runtime-ktx-2.7.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.concurrent:concurrent-futures:1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:emoji2-1.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:emoji2-1.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-java8:2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:core-1.13.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:savedstate-ktx-1.2.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:recyclerview-1.3.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-tooling-data-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-core-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:foundation-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:play-services-auth-api-phone-18.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okhttp3:okhttp:4.12.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-process-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:loader-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:lifecycle-livedata-ktx-2.8.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:autofill-1.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:guava:33.0.0-android",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:vectordrawable-animated-1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:integrity-1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:credentials-play-services-auth-1.2.0-rc01",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:material-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:accompanist-drawablepainter-0.32.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:firebase-common-ktx-21.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.code.gson:gson:2.11.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:activity-compose-1.9.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:fragment-1.5.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.errorprone:error_prone_annotations:2.27.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:ui-tooling-preview-release",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "aar:appcompat-resources-1.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "compile_and_runtime_not_namespaced_r_class_jar:debug:processDebugResources:R",
+          "scope": "compile"
+        }
+      ]
+    }
+  ],
+  "libraries": [
+    {
+      "name": "android-36",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/Android/Sdk/platforms/android-36/android.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "jdk-stubs",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/lsp/jdk-stubs.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.firebase:firebase-annotations:16.2.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.firebase/firebase-annotations/16.2.0/ba0806703ca285d03fa9c888b5868f101134a501/firebase-annotations-16.2.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "javax.inject:javax.inject:1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/javax.inject/javax.inject/1/6975da39a7040257bd51d21a231b76c915872d38/javax.inject-1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:hilt-android-2.51.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/95f455e594cf74e14911b8ac89e83dd6/transformed/hilt-android-2.51.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-unit-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/88648b7ac493e69e08560cec00988e83/transformed/ui-unit-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:savedstate-1.2.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/6e81c2e6c271c611e7ecf68cb03e4948/transformed/savedstate-1.2.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.room:room-common:2.6.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.room/room-common/2.6.1/ff1b9580850a9b7eef56554e356628d225785265/room-common-2.6.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:sqlite-framework-2.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/6b7fd7ea4c09446ac8b23ad33cd2da9d/transformed/sqlite-framework-2.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-runtime-ktx-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/b9134e9cb3e49e88bb2fc0569ba56b41/transformed/lifecycle-runtime-ktx-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:accompanist-systemuicontroller-0.34.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/8ff16a0472c1364c1130968ff95b4add/transformed/accompanist-systemuicontroller-0.34.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-util-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/6204f626778a8d344288307ea6543318/transformed/ui-util-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-viewmodel-ktx-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/9b092c1e5cb316d995e87ea98880478b/transformed/lifecycle-viewmodel-ktx-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-runtime-compose-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c34332c946ec69105e51e8f1048c333d/transformed/lifecycle-runtime-compose-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-ui-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/9ecd53f5d5a434eccd02138f70bbf764/transformed/media3-ui-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-storage-ktx-21.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/9ac57209ef8fb592163c08d04c0eebc3/transformed/firebase-storage-ktx-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:core-splashscreen-1.0.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/e924fc82856f2ad94cecf51217260491/transformed/core-splashscreen-1.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:navigation-runtime-2.7.7",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/8084c4478b7367c6a2266d446197dfcd/transformed/navigation-runtime-2.7.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-viewmodel-savedstate-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/5f6833559f1dc52ff78c5b534a3e2919/transformed/lifecycle-viewmodel-savedstate-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:coil-compose-base-2.7.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/6e24b3215d674541d63edf4606b8cce7/transformed/coil-compose-base-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:core-runtime-2.2.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/64c2b469cf7eb3c92a36539d385982f3/transformed/core-runtime-2.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.9.0/f320478990d05e0cfaadd74f9619fd6027adbf37/kotlin-stdlib-jdk7-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-common-21.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/ef72079313ae5d8701434a92f77e1119/transformed/firebase-common-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-geometry-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/1e01b03b5702a7757fd40b5fe7bb3d47/transformed/ui-geometry-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:runtime-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/f32f8e1b727aeac86d15a23a9adaad33/transformed/runtime-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.8.1/bb0e192bd7c2b6b8217440d36e9758e377e450/kotlinx-coroutines-core-jvm-1.8.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:exifinterface-1.3.7",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/9c9add6ac66e6ae49a084c441ae43a94/transformed/exifinterface-1.3.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.squareup.okio:okio-jvm:3.9.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.squareup.okio/okio-jvm/3.9.0/eaa4f7858a1e80908b1a2e861e662edd7c6cbbb5/okio-jvm-3.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:material-icons-core-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/7e5ad844d16984f074ad0499985434f1/transformed/material-icons-core-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:play-services-base-18.1.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/9a900c83208cebf066af9e20f5187f32/transformed/play-services-base-18.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:room-ktx-2.6.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/e103c0b63e475053886be10186fcb63b/transformed/room-ktx-2.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:viewpager-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/48a52300edc54d2a745e9e3be2b45944/transformed/viewpager-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:tracing-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/dacb8813f507328d4608375ca0a2955a/transformed/tracing-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-play-services/1.8.1/71eb0cace3aaa93591a613a32c92853c464d2a53/kotlinx-coroutines-play-services-1.8.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:navigation-common-2.7.7",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/e78332852771629f19100a492f5e6b27/transformed/navigation-common-2.7.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.datastore:datastore-core-okio-jvm:1.1.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.datastore/datastore-core-okio-jvm/1.1.1/cba5887aaa9316d650b3ebc667243ed3a05f4407/datastore-core-okio-jvm-1.1.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:sqlite-2.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/452ec211553a17627e913904192872c7/transformed/sqlite-2.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-appcheck-18.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/b701e399725b8343cbfc958434372dac/transformed/firebase-appcheck-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-graphics-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/3f9f1a9b55ab14d2aae1a762d6f3e6e5/transformed/ui-graphics-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-database-21.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/719aa4a2ee17dc88f9157baff31802fd/transformed/firebase-database-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:paging-runtime-3.3.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/335e9f327c2f2623482a60e4a16405ae/transformed/paging-runtime-3.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:material-ripple-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/4b0faa8dcb67e06315dde4c090097f57/transformed/material-ripple-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-auth-interop-20.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/2ccb582954a932e5b34e4bf04a7bf150/transformed/firebase-auth-interop-20.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:paging-runtime-ktx-3.3.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/429347ab0388229f3ca38c2474f9ee07/transformed/paging-runtime-ktx-3.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-viewmodel-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/13f92e695d0121ef68b88810fd1021f1/transformed/lifecycle-viewmodel-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.code.findbugs:jsr305:3.0.2",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:foundation-layout-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/0f427017415256be2d124bbfb85de3aa/transformed/foundation-layout-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:hilt-navigation-compose-1.2.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/1c130060f8f95b12a9ea225eb41ba4b5/transformed/hilt-navigation-compose-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-database-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/971c3725d72545c93ebf20ddd2cae6c9/transformed/media3-database-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.dagger:dagger:2.51.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:core-ktx-1.13.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c875abc2f5f69028144c4ab4ff2d99a7/transformed/core-ktx-1.13.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:localbroadcastmanager-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/08120c3f4b6bc62334fd4145f05a3845/transformed/localbroadcastmanager-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:activity-1.9.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/7bd54b22bd94d5d85058e9722849b11f/transformed/activity-1.9.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:coil-2.7.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/e39472431f188d6123c51cb5fb81910c/transformed/coil-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:navigation-compose-2.7.7",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/02297885088eee92813ffaa57cf6bc6f/transformed/navigation-compose-2.7.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:paging-compose-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/ede093234d9fc26c841d3fbdcca6c665/transformed/paging-compose-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:play-services-basement-18.3.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/a9ee9ae65bad956a6890bb754df7a7fa/transformed/play-services-basement-18.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.paging:paging-common-ktx:3.3.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.paging/paging-common-ktx/3.3.0/2ad14aed781c4a73ed4dbb421966d408a0a06686/paging-common-ktx-3.3.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-tooling-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/5e440309863d8d5f7faccfa0a4ccaa1b/transformed/ui-tooling-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-common-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/1cf5a7b972f1f30cb9c7293369e7a373/transformed/media3-common-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-livedata-core-ktx-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/160336d446b55ef955d9edc673a41f63/transformed/lifecycle-livedata-core-ktx-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:paging-common-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/9e7a4c20cd3c0a62ca5ebc3bfd2d817b/transformed/paging-common-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:coil-compose-2.7.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/d804b8851166449e8a7a7b9adf666114/transformed/coil-compose-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:material3-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/1792005bb29ae6cc6ffaa01b3b233ce6/transformed/material3-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-livedata-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/f791245d266f26c4c2a4ea72075111d9/transformed/lifecycle-livedata-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.datastore/datastore-preferences-core-jvm/1.1.1/e562d4a944240c0e67317f0b862da24aca3aabc/datastore-preferences-core-jvm-1.1.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:activity-ktx-1.9.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/b2509a90f4d009fbef500af52ab16e21/transformed/activity-ktx-1.9.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:browser-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/b1f037b0a88532d19b2cf56a34e56136/transformed/browser-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:credentials-1.2.0-rc01",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/36870b154800f5828d9ea0d22f4cbe89/transformed/credentials-1.2.0-rc01/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-exoplayer-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/055df26a7f89c36bc2d040fb030460e0/transformed/media3-exoplayer-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-android-extensions-runtime/1.9.22/ee3bc0c3b55cb516ac92d6a093e1b939166b86a2/kotlin-android-extensions-runtime-1.9.22.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-exoplayer-hls-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/83b5b1894c73a094c059d7e36e2d1ef3/transformed/media3-exoplayer-hls-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-datasource-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/31f0a7d7e1f7be48c533afba46cfe489/transformed/media3-datasource-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:versionedparcelable-1.1.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/66c2cdbcf213f6a4eef06e38b9f032ba/transformed/versionedparcelable-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:customview-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/88d81e38edb687618d0f891d04ef2ce2/transformed/customview-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/7dd563845e2a4f6e2c4a2ebd6a1c2fe7/transformed/ui-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:runtime-saveable-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/0f59ec6875bf8463e05554c18eec3399/transformed/runtime-saveable-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:startup-runtime-1.1.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/cb74c4fb72f57331f2d279680f580cac/transformed/startup-runtime-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-storage-21.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/18f9d279246e53a2bf82a5b6b1ba4db1/transformed/firebase-storage-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:animation-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/a2ad49b738ae9513928d4281648186b1/transformed/animation-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-parcelize-runtime/1.9.22/de4a21d6560cadd035c69ba3af3ad1afecc95299/kotlin-parcelize-runtime-1.9.22.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.annotation:annotation-jvm:1.8.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.8.0/b8a16fe526014b7941c1debaccaf9c5153692dbb/annotation-jvm-1.8.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-auth-23.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/003d7a7a7cd336e3e8d66fc152390a34/transformed/firebase-auth-23.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:hilt-navigation-1.2.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/38ebd7cf6dea5c5d66648ce3e2463989/transformed/hilt-navigation-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:animation-core-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/454913b64cbaced0214bfe4afc370ffc/transformed/animation-core-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.guava:failureaccess:1.0.2",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.2/c4a06a64e650562f30b7bf9aaec1bfed43aca12b/failureaccess-1.0.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-container-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/049f9a201f129d259bcb3fc43862e506/transformed/media3-container-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:play-services-tasks-18.1.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/3d0d7b0f0998d553b0b6de7995e2c9e9/transformed/play-services-tasks-18.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-session-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/ddad52a35d4b9511d2e36903dea1a703/transformed/media3-session-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-extractor-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/06e31c45fdfbfa77b53860d7bd3e98c7/transformed/media3-extractor-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:datastore-preferences-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/2e48d85d4d27726b9021ae734cb01e3d/transformed/datastore-preferences-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib:2.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.0.0/b48df2c4aede9586cc931ead433bc02d6fd7879e/kotlin-stdlib-2.0.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:navigation-common-ktx-2.7.7",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/08ae1c0943d43d2bab376d5aee1e70b3/transformed/navigation-common-ktx-2.7.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-database-ktx-21.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/182ee4d0585bd35cb426af16aa3c69e5/transformed/firebase-database-ktx-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:dagger-lint-aar-2.51.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/1470f632679b5c45a632300b466dfe70/transformed/dagger-lint-aar-2.51.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains:annotations:23.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/23.0.0/8cc20c07506ec18e0834947b84a864bfc094484e/annotations-23.0.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:vectordrawable-1.1.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/159e80bb1971df70bdf414869b50dedc/transformed/vectordrawable-1.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.collection:collection-ktx:1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-ktx/1.4.0/2ad14aed781c4a73ed4dbb421966d408a0a06686/collection-ktx-1.4.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-auth-ktx-23.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/ee008b16cc872bafa8b6837ce9d360b3/transformed/firebase-auth-ktx-23.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media-1.7.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c8ff60b275e491ca8207da5cc0ea3f5f/transformed/media-1.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:material-icons-extended-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/99229cf768db20b4c8abc08597ba9232/transformed/material-icons-extended-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:interpolator-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/1d841bc8baef190e6034b21618a64ab7/transformed/interpolator-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-appcheck-interop-17.1.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/0cb289848759ab2a41946ec44dd472be/transformed/firebase-appcheck-interop-17.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:coil-base-2.7.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/503be7c3ea4490683cda629e507b2e86/transformed/coil-base-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:recaptcha-18.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/71dc47dff5e74bdd5e8294f3dd0e648a/transformed/recaptcha-18.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.arch.core:core-common:2.2.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.2.0/5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3/core-common-2.2.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:datastore-core-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/e86557d76e3eb0900c4265cfdacbd86e/transformed/datastore-core-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.dagger:hilt-core:2.51.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-components-18.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/31e71b1b1ef2259e3112ceabe9e55109/transformed/firebase-components-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-test-manifest-1.6.8",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c7f0a5d040e7a88a11363e5aed01e3a0/transformed/ui-test-manifest-1.6.8/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:annotation-experimental-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/d09effb6e15485a433bc7027e26edfa5/transformed/annotation-experimental-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:profileinstaller-1.3.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/10c3190af08e5eff415745a512f97d56/transformed/profileinstaller-1.3.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-runtime-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c4665de9b6ff3a06f999db3f692d6428/transformed/lifecycle-runtime-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:room-runtime-2.6.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/eca5561bc55d269318c4f913b238cdef/transformed/room-runtime-2.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:customview-poolingcontainer-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/0e7b275c32fc2982f225b62184f62c30/transformed/customview-poolingcontainer-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:datastore-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/899b02e036348c6b88e77a8fae53e5ec/transformed/datastore-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.collection:collection-jvm:1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-jvm/1.4.0/e209fb7bd1183032f55a0408121c6251a81acb49/collection-jvm-1.4.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:media3-decoder-1.4.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/96fe6d99c45eb62197059d71309c737b/transformed/media3-decoder-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-database-collection-18.0.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/d72955881a6eb566691e3cdcb466bcf0/transformed/firebase-database-collection-18.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-text-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/b998746c10d0e907234aeb435c2860e8/transformed/ui-text-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-viewmodel-compose-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/83d41905a8656461dc7c2765e1721009/transformed/lifecycle-viewmodel-compose-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:navigation-runtime-ktx-2.7.7",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/498e422f5ed015932f94daec7fbdc399/transformed/navigation-runtime-ktx-2.7.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.concurrent:concurrent-futures:1.1.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.1.0/50b7fb98350d5f42a4e49704b03278542293ba48/concurrent-futures-1.1.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-jvm/2.8.4/7174a594afb73a9ad9ac9074ce78b94af3cc52a7/lifecycle-common-jvm-2.8.4.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:emoji2-1.3.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/d7b19cc658d21dcaa856154a00ef74a3/transformed/emoji2-1.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        },
+        {
+          "path": "/home/.gradle/caches/transforms-4/d7b19cc658d21dcaa856154a00ef74a3/transformed/emoji2-1.3.0/jars/libs/repackaged.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-common-java8:2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-java8/2.8.4/2ad14aed781c4a73ed4dbb421966d408a0a06686/lifecycle-common-java8-2.8.4.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.8.1/73e2acdd18df99dd4849d99f188dff529fc0afe0/kotlinx-coroutines-android-1.8.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:core-1.13.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c952a871574853e6dc63b4017a50cd28/transformed/core-1.13.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:savedstate-ktx-1.2.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/455f3bfc2c99340aeba9c3524c06c51a/transformed/savedstate-ktx-1.2.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.9.0/e000bd084353d84c9e888f6fb341dc1f5b79d948/kotlin-stdlib-jdk8-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:recyclerview-1.3.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/a618bb61c3fa6f4fb8604ab2087c3446/transformed/recyclerview-1.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-tooling-data-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/7343406df551c60fe6a60e70214100fe/transformed/ui-tooling-data-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-livedata-core-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/c60e82f89f5a4acfb003cf3e66d64a77/transformed/lifecycle-livedata-core-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:foundation-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/5d1ddf54bb7996e990daec5343cec8c7/transformed/foundation-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:play-services-auth-api-phone-18.0.2",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/d0dbe946b82522b3e6151325edea001a/transformed/play-services-auth-api-phone-18.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.squareup.okhttp3:okhttp:4.12.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.squareup.okhttp3/okhttp/4.12.0/2f4525d4a200e97e1b87449c2cd9bd2e25b7e8cd/okhttp-4.12.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-process-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/0fc9948ca19db9cbc64d63264c075bb3/transformed/lifecycle-process-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:loader-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/a735650e8c9ca45d92a5a0b18a554d59/transformed/loader-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:lifecycle-livedata-ktx-2.8.4",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/3176623e75339bbec1f998fe85b0295b/transformed/lifecycle-livedata-ktx-2.8.4/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:autofill-1.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/6e69de73f6d7fe6beac4b5c8bd081a86/transformed/autofill-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.guava:guava:33.0.0-android",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-android/cfbbdc54f232feedb85746aeeea0722f5244bb9a/guava-33.0.0-android.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:vectordrawable-animated-1.1.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/420b397475beea686423360dafce5583/transformed/vectordrawable-animated-1.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:integrity-1.2.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/4d6643b1fc96a672666510ec1d389778/transformed/integrity-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:credentials-play-services-auth-1.2.0-rc01",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/690ea45068dce5fe6e4240732115037f/transformed/credentials-play-services-auth-1.2.0-rc01/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:material-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/0df333eb93dd786b2da8058883647422/transformed/material-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:accompanist-drawablepainter-0.32.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/47308f7a333e7923c926f13b1f3b3ce6/transformed/accompanist-drawablepainter-0.32.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:firebase-common-ktx-21.0.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/4ed03dd8cf21cf9cf66753847533e9e4/transformed/firebase-common-ktx-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.code.gson:gson:2.11.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.11.0/527175ca6d81050b53bdd4c457a6d6e017626b0e/gson-2.11.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:activity-compose-1.9.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/817aabda46198c0d84b4c5a31900577b/transformed/activity-compose-1.9.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:fragment-1.5.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/b6c45b8f3a7c431331108b32f15db70b/transformed/fragment-1.5.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.errorprone:error_prone_annotations:2.27.0",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.27.0/91b2c29d8a6148b5e2e4930f070d4840e2e48e34/error_prone_annotations-2.27.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:ui-tooling-preview-release",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/8e26af11f72ccb0f08c2f2d680eaaadf/transformed/ui-tooling-preview-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "aar:appcompat-resources-1.6.1",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/transforms-4/a8f7fe9dd225e9c7fe693302d3020553/transformed/appcompat-resources-1.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "compile_and_runtime_not_namespaced_r_class_jar:debug:processDebugResources:R",
+      "type": "COMPILE",
+      "roots": [
+        {
+          "path": "/storage/emulated/0/AndroidIDEProjects/BeatPlay/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar",
+          "type": "CLASSES"
+        }
+      ]
+    }
+  ],
+  "sdks": [
+    {
+      "name": "17",
+      "type": "jdk",
+      "version": "JDK_17",
+      "homePath": "/opt/temurin/current",
+      "roots": [
+        {
+          "url": "jar:///home/lsp/jdk-stubs.jar!/",
+          "type": "CLASSES"
+        }
+      ],
+      "additionalData": ""
+    }
+  ],
+  "kotlinSettings": [
+    {
+      "name": "BeatPlay",
+      "module": "BeatPlay",
+      "useProjectSettings": false,
+      "sourceRoots": [],
+      "configFileItems": [],
+      "implementedModuleNames": [],
+      "dependsOnModuleNames": [],
+      "additionalVisibleModuleNames": [],
+      "productionOutputPath": null,
+      "testOutputPath": null,
+      "sourceSetNames": [],
+      "isTestModule": false,
+      "externalProjectId": "",
+      "isHmppEnabled": false,
+      "pureKotlinSourceFolders": [],
+      "kind": "default",
+      "compilerArguments": "J{\"pluginClasspaths\":[\"/home/acslab/lsp/kotlin/lib/kotlin-compose-compiler-plugin-embeddable-2.3.0.jar\"]}",
+      "additionalArguments": null,
+      "scriptTemplates": null,
+      "scriptTemplatesClasspath": null,
+      "copyJsLibraryFiles": false,
+      "outputDirectoryForJsLibraryFiles": null,
+      "targetPlatform": null,
+      "externalSystemRunTasks": [],
+      "version": 1,
+      "flushNeeded": false
+    },
+    {
+      "name": "app",
+      "module": "app",
+      "useProjectSettings": false,
+      "sourceRoots": [],
+      "configFileItems": [],
+      "implementedModuleNames": [],
+      "dependsOnModuleNames": [],
+      "additionalVisibleModuleNames": [],
+      "productionOutputPath": null,
+      "testOutputPath": null,
+      "sourceSetNames": [],
+      "isTestModule": false,
+      "externalProjectId": "",
+      "isHmppEnabled": false,
+      "pureKotlinSourceFolders": [],
+      "kind": "default",
+      "compilerArguments": "J{\"pluginClasspaths\":[\"/home/acslab/lsp/kotlin/lib/kotlin-compose-compiler-plugin-embeddable-2.3.0.jar\"]}",
+      "additionalArguments": null,
+      "scriptTemplates": null,
+      "scriptTemplatesClasspath": null,
+      "copyJsLibraryFiles": false,
+      "outputDirectoryForJsLibraryFiles": null,
+      "targetPlatform": null,
+      "externalSystemRunTasks": [],
+      "version": 1,
+      "flushNeeded": false
+    }
+  ],
+  "javaSettings": [
+    {
+      "module": "BeatPlay",
+      "inheritedCompilerOutput": false,
+      "excludeOutput": false,
+      "compilerOutput": null,
+      "compilerOutputForTests": null,
+      "languageLevelId": "JDK_17",
+      "manifestAttributes": {}
+    },
+    {
+      "module": "app",
+      "inheritedCompilerOutput": false,
+      "excludeOutput": false,
+      "compilerOutput": null,
+      "compilerOutputForTests": null,
+      "languageLevelId": "JDK_17",
+      "manifestAttributes": {}
+    }
+  ]
+}
